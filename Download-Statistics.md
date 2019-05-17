@@ -21,7 +21,7 @@ This was created on May 17th, 2019 using the data from this public gist: https:/
 | 8.1.1234 | 0       | 267     | 48      | 214     | 2       | 1       | 50    | 482   | 532    | 91%   | 49%   |
 | 8.1.1222 | 53      | 137     | 48      | 214     | 2       | 1       | 103   | 352   | 455    | 77%   | 58%   |
 | 8.1.1201 | 80      | 315     | 115     | 833     | 5       | 10      | 200   | 1158  | 1358   | 85%   | 70%   |
-|TOTAL     |         |         |         |         |         |         |       |       |**13.389**|**90%**|**49%**|
+|**TOTAL **|         |         |         |         |         |         |       |     |**13.389**|**90%**|**49%**|
 
 
 So in general, about **90%** of all downloads will be for the 64bit version of the Vim builds. At the same time the ratio between installer and zip file is roughly **50%**. While the download of the pdb/debug zip files is negligible I find it quite surprising, that the 32bit downloads is only about 10% on average. Also I would certainly not have expected that the installer makes up about half of the downloads. At the same time around 14.000 downloads in total is quite impressing for a 3 week period.
