@@ -1,5 +1,10 @@
-* [Releases in 2016](Releases-in-2016)
-* [Releases in 2017](Releases-in-2017)
-* [Releases in 2018](Releases-in-2018)
-* [Releases in 2019](Releases-in-2019)
-* [Releases in 2020](Releases-in-2020)
+* [Releases in 2016](Releases-in-2016)<br/>
+  7.4.1185 - 8.0.0134
+* [Releases in 2017](Releases-in-2017)<br/>
+  8.0.0142 - 8.0.1427
+* [Releases in 2018](Releases-in-2018)<br/>
+  8.0.1428 - 8.1.0671
+* [Releases in 2019](Releases-in-2019)<br/>
+  8.1.0677 - 8.2.0069
+* [Releases in 2020](Releases-in-2020)<br/>
+  8.2.0080 -
