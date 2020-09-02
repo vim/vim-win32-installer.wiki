@@ -222,3 +222,4 @@
 ## 2020-09
 * [v8.2.1558](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.1558)
 * [v8.2.1563](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.1563)
+* [v8.2.1578](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.1578)
