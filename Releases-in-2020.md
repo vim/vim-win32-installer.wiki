@@ -278,3 +278,5 @@
 * [v8.2.1923](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.1923)
 * [v8.2.1928](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.1928)
 * [v8.2.1931](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.1931)
+## 2020-11
+* [v8.2.1941](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.1941)
