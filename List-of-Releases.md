@@ -7,4 +7,6 @@
 * [Releases in 2019](Releases-in-2019)<br/>
   8.1.0677 - 8.2.0069
 * [Releases in 2020](Releases-in-2020)<br/>
-  8.2.0080 -
+  8.2.0080 - 8.2.2257
+* [Releases in 2021](Releases-in-2021)<br/>
+  8.2.2269 -
