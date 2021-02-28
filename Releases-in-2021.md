@@ -50,3 +50,4 @@
 * [v8.2.2549](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.2549)
 * [v8.2.2553](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.2553)
 * [v8.2.2557](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.2557)
+* [v8.2.2559](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.2559)
