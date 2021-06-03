@@ -139,3 +139,4 @@
 ## 2021-06
 * [v8.2.2920](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.2920)
 * [v8.2.2929](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.2929)
+* [v8.2.2932](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.2932)
