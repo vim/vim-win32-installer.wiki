@@ -222,3 +222,4 @@
 * [v8.2.3378](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.3378)
 * [v8.2.3384](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.3384)
 * [v8.2.3386](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.3386)
+* [v8.2.3388](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.3388)
