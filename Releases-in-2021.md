@@ -271,3 +271,5 @@
 * [v8.2.3564](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.3564)
 * [v8.2.3565](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.3565)
 * [v8.2.3568](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.3568)
+## 2021-11
+* [v8.2.3570](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.3570)
