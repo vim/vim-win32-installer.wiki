@@ -12,3 +12,4 @@
 * [v8.2.4065](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.4065)
 * [v8.2.4072](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.4072)
 * [v8.2.4087](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.4087)
+* [v8.2.4092](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.4092)
