@@ -149,3 +149,4 @@
 * [v8.2.5119](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.5119)
 * [v8.2.5126](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.5126)
 * [v8.2.5136](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.5136)
+* [v8.2.5141](https://github.com/vim/vim-win32-installer/releases/tag/v8.2.5141)
