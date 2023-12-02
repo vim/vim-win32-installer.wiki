@@ -203,3 +203,4 @@
 * [v9.0.2136](https://github.com/vim/vim-win32-installer/releases/tag/v9.0.2136)
 ## 2023-12
 * [v9.0.2138](https://github.com/vim/vim-win32-installer/releases/tag/v9.0.2138)
+* [v9.0.2143](https://github.com/vim/vim-win32-installer/releases/tag/v9.0.2143)
