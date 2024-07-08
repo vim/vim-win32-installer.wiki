@@ -130,3 +130,4 @@
 ## 2024-07
 * [v9.1.0532](https://github.com/vim/vim-win32-installer/releases/tag/v9.1.0532)
 * [v9.1.0538](https://github.com/vim/vim-win32-installer/releases/tag/v9.1.0538)
+* [v9.1.0544](https://github.com/vim/vim-win32-installer/releases/tag/v9.1.0544)
