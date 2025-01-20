@@ -13,3 +13,4 @@
 * [v9.1.1019](https://github.com/vim/vim-win32-installer/releases/tag/v9.1.1019)
 * [v9.1.1024](https://github.com/vim/vim-win32-installer/releases/tag/v9.1.1024)
 * [v9.1.1039](https://github.com/vim/vim-win32-installer/releases/tag/v9.1.1039)
+* [v9.1.1043](https://github.com/vim/vim-win32-installer/releases/tag/v9.1.1043)
