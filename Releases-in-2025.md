@@ -148,3 +148,4 @@
 ## 2025-07
 * [v9.1.1504](https://github.com/vim/vim-win32-installer/releases/tag/v9.1.1504)
 * [v9.1.1508](https://github.com/vim/vim-win32-installer/releases/tag/v9.1.1508)
+* [v9.1.1512](https://github.com/vim/vim-win32-installer/releases/tag/v9.1.1512)
