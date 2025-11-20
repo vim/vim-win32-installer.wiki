@@ -243,3 +243,4 @@
 * [v9.1.1917](https://github.com/vim/vim-win32-installer/releases/tag/v9.1.1917)
 * [v9.1.1918](https://github.com/vim/vim-win32-installer/releases/tag/v9.1.1918)
 * [v9.1.1919](https://github.com/vim/vim-win32-installer/releases/tag/v9.1.1919)
+* [v9.1.1924](https://github.com/vim/vim-win32-installer/releases/tag/v9.1.1924)
