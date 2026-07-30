@@ -152,3 +152,4 @@
 * [v9.2.0865](https://github.com/vim/vim-win32-installer/releases/tag/v9.2.0865)
 * [v9.2.0870](https://github.com/vim/vim-win32-installer/releases/tag/v9.2.0870)
 * [v9.2.0875](https://github.com/vim/vim-win32-installer/releases/tag/v9.2.0875)
+* [v9.2.0881](https://github.com/vim/vim-win32-installer/releases/tag/v9.2.0881)
